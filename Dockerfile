@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 ARG BUILD_FROM=ghcr.io/chukysoria/baseimage-alpine:v3.0.2-3.25@sha256:c81e69f91f432f1bc872d48247260fe9fc286e8b8aed8be2d8f40c380788bbdc
-ARG BUILD_EXT_RELEASE="1.37.5-alpine@sha256:bbe684a02d6b0db54256ff88eac9754f4519284a7b26314afc241fd7d0918191"
+ARG BUILD_EXT_RELEASE="1.38.0-alpine@sha256:2a74f1a9c84a5c51a516e506628b0ceadc4b86d59612857a724f4a0f91aa9707"
 FROM ghcr.io/dani-garcia/vaultwarden:${BUILD_EXT_RELEASE} AS source
 FROM ${BUILD_FROM} AS release
 
